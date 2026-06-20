@@ -1,0 +1,244 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: #f4f7fc;
+    padding: 30px;
+}
+
+/* Container */
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+
+header{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1{
+    color: #2563eb;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p{
+    color: #666;
+}
+
+/* Summary Cards */
+
+.cards{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.card{
+    flex: 1;
+    min-width: 220px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card i{
+    font-size: 40px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.card h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    color: #555;
+}
+
+.paid i{
+    color: #22c55e;
+}
+
+.unpaid i{
+    color: #ef4444;
+}
+
+/* Controls */
+
+.controls{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.controls input,
+.controls select{
+    flex: 1;
+    min-width: 220px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+.controls input:focus,
+.controls select:focus{
+    border-color: #2563eb;
+}
+
+.controls button{
+    padding: 14px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.controls button:hover{
+    background: #1d4ed8;
+}
+
+/* Search */
+
+.search-box{
+    margin-bottom: 20px;
+}
+
+.search-box input{
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box input:focus{
+    border-color: #2563eb;
+}
+
+/* Table */
+
+.table-container{
+    background: white;
+    border-radius: 15px;
+    overflow-x: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead{
+    background: #2563eb;
+    color: white;
+}
+
+th,
+td{
+    padding: 18px;
+    text-align: center;
+}
+
+tbody tr{
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover{
+    background: #f8f9ff;
+}
+
+/* Status Button */
+
+.status-btn{
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.done{
+    background: #22c55e;
+}
+
+.not-done{
+    background: #ef4444;
+}
+
+/* Action Buttons */
+
+.action-btn{
+    border: none;
+    padding: 10px;
+    margin: 0 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+.edit{
+    background: orange;
+}
+
+.delete{
+    background: crimson;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.cards{
+    flex-direction: column;
+}
+
+.controls{
+    flex-direction: column;
+}
+
+.controls input,
+.controls select,
+.controls button{
+    width: 100%;
+}
+
+header h1{
+    font-size: 28px;
+}
+
+table{
+    min-width: 700px;
+}
+
+}
